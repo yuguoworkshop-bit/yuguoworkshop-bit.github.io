@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — AirWand: Remote for LG TV</title>
+  <title>Privacy Policy — AirWand: Wi-Fi TV Remote</title>
   <style>
     :root { color-scheme: dark; }
     body {
@@ -17,6 +17,7 @@
     main {
       max-width: 760px;
       margin: 0 auto;
+      overflow-wrap: anywhere;
       background: #181317;
       border: 1px solid #352930;
       border-radius: 20px;
@@ -26,7 +27,7 @@
     h2 { margin-top: 26px; font-size: 1.15rem; color: #ff6b98; }
     p, li { color: #d6cbd1; font-size: 0.96rem; }
     a { color: #ff6b98; }
-    .meta { color: #9c8c95; font-size: 0.85rem; margin-bottom: 20px; }
+    .meta { color: #bfadb8; font-size: 0.85rem; margin-bottom: 20px; }
     .disclaimer {
       margin-top: 28px;
       padding: 14px 16px;
@@ -41,93 +42,83 @@
 <body>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">App: <strong>AirWand: Remote for LG TV</strong> (<code>com.airwand.remote.webos</code>) · Effective Date: December 24, 2026</p>
+    <p class="meta"><strong>AirWand: Wi-Fi TV Remote</strong> · YG Workshop<br>
+      <code>com.airwand.remote.webos</code><br>Effective December 28, 2026</p>
+    <p>AirWand lets you use your Android phone as a remote for compatible TVs and streaming players.
+      You can use the app without creating an AirWand account. This policy explains how YG Workshop
+      handles information in AirWand, including optional features that may vary by version or device.</p>
 
-    <p>
-      This Privacy Policy explains how <strong>AirWand: Remote for LG TV</strong> ("AirWand", "we", "our")
-      handles information when you use the mobile application.
-    </p>
+    <h2>1. Finding and controlling your devices</h2>
+    <p>AirWand uses your local network to find and communicate with compatible LG webOS, Roku,
+      Samsung Tizen, Android TV, Google TV, Xiaomi Mi TV and Mi Box, Amazon Fire TV and VIZIO
+      SmartCast devices. Discovery can send network queries and check local addresses for compatible
+      devices. You can also enter an IP address yourself.</p>
+    <p>Depending on the device, the app exchanges device names, models, local IP and MAC addresses,
+      pairing codes and credentials, remote commands, volume and playback status, and lists of apps,
+      channels and inputs. If you use the phone keyboard, AirWand sends the text you submit to the
+      selected device. The TV or app receiving the text may process it under its own policy.</p>
+    <p>These remote-control exchanges go directly to devices on your network. AirWand does not send
+      them to YG Workshop or use them for advertising. Some devices use unencrypted local connections.
+      Use a trusted network and confirm the device before pairing or sending text.</p>
 
-    <h2>1. Local-Network TV Control Only</h2>
-    <p>
-      AirWand communicates directly with your LG webOS TV over your local Wi-Fi network (LAN) using
-      local SSDP discovery, Wake-on-LAN, and local WebSocket connections. We do <strong>not</strong> operate
-      any remote server that collects, stores, or transmits your TV IP address, pairing client key,
-      MAC address, installed TV apps, channel list, or remote control commands.
-    </p>
-    <p>
-      All saved TV profiles, pairing keys, and app preferences are stored exclusively on your device
-      in Android local storage and can be removed at any time by clearing app data or uninstalling the app.
-    </p>
+    <h2>2. Optional Fire TV debugging connection</h2>
+    <p>Standard Fire TV PIN pairing does not require Android Debug Bridge (ADB). If you choose the
+      advanced ADB option, you must enable debugging and authorize the connection on your Fire TV.
+      Debugging grants broader access than a remote needs. AirWand uses the connection only to send
+      predefined remote button commands to the selected Fire TV over local Wi-Fi.</p>
+    <p>AirWand creates a temporary key for the session, does not save that key and does not upload
+      ADB session data. The connection ends when you tap End ADB or the app leaves the foreground
+      and its activity stops. This does not switch off debugging on the TV. Turn it off there when
+      you finish.</p>
 
-    <h2>2. Advertising &amp; Regional Consent (Google AdMob &amp; UMP)</h2>
-    <p>
-      The free version of AirWand displays a fixed bottom banner advertisement provided by
-      <strong>Google AdMob</strong>. AdMob may automatically collect device identifiers (such as the
-      Android Advertising ID), IP address, approximate location, diagnostic/crash metrics, and ad
-      interaction data to serve, measure, and protect ads against fraud in accordance with Google's Privacy Policy.
-    </p>
-    <p>
-      For users in the European Economic Area (EEA), the United Kingdom, Switzerland, and other regions
-      with privacy consent regulations, AirWand uses Google's certified <strong>User Messaging Platform (UMP)</strong>
-      aligned with IAB TCF standards to request your consent before serving personalized or non-personalized ads.
-      You can review, change, or withdraw your advertising privacy choices at any time inside the app via
-      <strong>Settings &rarr; Ad Privacy</strong>, or through your Android system settings
-      (<strong>Settings &rarr; Google &rarr; Ads</strong>).
-    </p>
-    <p>
-      You can review Google's advertising privacy practices at
-      <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">https://policies.google.com/technologies/ads</a>.
-      Upgrading to AirWand Pro removes all banner advertisements from the app.
-    </p>
+    <h2>3. Motion controls</h2>
+    <p>When you enable the gyro Air Pointer on a compatible device, AirWand processes motion readings
+      on your phone to generate pointer movements. It does not save or upload the sensor readings.</p>
 
-    <h2>3. In-App Purchases &amp; Subscriptions (Google Play Billing)</h2>
-    <p>
-      Optional Pro upgrades (auto-renewing monthly subscription or lifetime one-time purchase) are processed
-      securely by <strong>Google Play Billing</strong>. We never receive or store your credit card or payment details.
-      Google Play provides purchase tokens solely to verify your Pro entitlement on your device. Monthly
-      subscriptions automatically renew unless canceled before the end of the current billing period in
-      <a href="https://play.google.com/store/account/subscriptions" target="_blank" rel="noopener">Google Play Subscriptions</a>.
-    </p>
+    <h2>4. Advertising and privacy choices</h2>
+    <p>The free version displays Google AdMob banner ads. Google’s Mobile Ads SDK may collect and
+      share IP addresses, approximate location inferred from IP addresses, device or account identifiers
+      such as the Android Advertising ID, interactions with the app and ads, and diagnostic information
+      such as crash logs. Google uses these data for advertising, measurement, analytics and fraud
+      prevention. AirWand Pro removes banner ads.</p>
+    <p>AirWand uses Google’s User Messaging Platform to request and manage privacy choices where
+      applicable. Where available, use <strong>Settings → Ad Privacy Settings</strong> to review
+      or change your choices. You can also manage your advertising ID in Android settings.
+      See <a href="https://policies.google.com/technologies/ads">How Google uses information for ads</a>
+      and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>.</p>
 
-    <h2>4. Motion Sensors</h2>
-    <p>
-      When you enable the optional Gyro Air Pointer feature, AirWand reads your phone's built-in
-      gyroscope/motion sensor in real time solely to move the cursor on your local TV screen.
-      Sensor data is never recorded, stored, or sent off your local network.
-    </p>
+    <h2>5. Purchases and subscriptions</h2>
+    <p>Google Play processes the optional monthly subscription and lifetime purchase. AirWand uses
+      purchase information returned by Google Play to check and restore Pro access. YG Workshop
+      does not receive your payment card details. Manage or cancel a subscription in
+      <a href="https://play.google.com/store/account/subscriptions">Google Play Subscriptions</a>.
+      Uninstalling the app does not cancel a subscription.</p>
 
-    <h2>5. Data Retention &amp; Deletion</h2>
-    <p>
-      Because AirWand does not create user accounts or store personal data on developer-operated servers,
-      all local app data can be permanently deleted at any time by clearing the app's storage in Android
-      Settings or uninstalling AirWand. You may also reset or delete your Android Advertising ID in your
-      device's Google settings at any time.
-    </p>
+    <h2>6. Storage, backups and deletion</h2>
+    <p>AirWand saves device profiles, reconnection credentials, preferences, favorites, cached TV lists,
+      and trial and entitlement information in Android app storage. YG Workshop does not operate a
+      server that stores your TV profiles or commands. Android may back up or transfer eligible app
+      data according to your device and backup settings.</p>
+    <p>Use Remove in the device list to forget a saved profile. Other cached data can remain until
+      you clear AirWand’s storage in Android settings or uninstall the app. To revoke access on a TV,
+      use its paired-device or permissions settings. Backups, purchases and advertising records are
+      managed separately through the relevant device or Google service.</p>
 
-    <h2>6. Children's Privacy</h2>
-    <p>
-      AirWand is a general-audience utility application and is not directed to children under 13.
-      We do not knowingly collect personal information from children.
-    </p>
+    <h2>7. Children’s privacy</h2>
+    <p>AirWand is a general-audience utility and is not directed to children under 13. We do not
+      knowingly collect personal information from children.</p>
 
-    <h2>7. Changes to This Policy</h2>
-    <p>
-      We may update this Privacy Policy from time to time. The updated version will be posted on this page
-      with a revised effective date.
-    </p>
+    <h2>8. Updates and contact</h2>
+    <p>We will post policy changes here with a revised effective date. For privacy questions or
+      support, contact YG Workshop at
+      <a href="mailto:yu.guo.workshop@gmail.com">yu.guo.workshop@gmail.com</a>.</p>
 
-    <h2>8. Contact</h2>
-    <p>
-      If you have questions about this Privacy Policy or AirWand support, please contact us at:
-      <a href="mailto:yu.guo.workshop@gmail.com"><strong>yu.guo.workshop@gmail.com</strong></a>.
-    </p>
-
-    <div class="disclaimer">
-      <strong>Trademark &amp; Non-Affiliation Disclaimer:</strong>
-      AirWand is an independent third-party remote control app for LG webOS TVs and is not affiliated with,
-      endorsed by, or sponsored by LG Electronics. "LG" and "webOS" are trademarks of LG Electronics Inc.
-    </div>
+    <footer class="disclaimer">
+      <strong>AirWand: Wi-Fi TV Remote</strong> is an independent app by YG Workshop. It is not
+      affiliated with, endorsed by or sponsored by LG, Roku, Samsung, Google, Xiaomi, Amazon or VIZIO.
+      All product names and trademarks, including webOS, Tizen, Android TV, Google TV, Mi TV,
+      Mi Box, Fire TV and SmartCast, belong to their respective owners.
+    </footer>
   </main>
 </body>
 </html>
